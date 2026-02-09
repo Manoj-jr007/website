@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Flipkart</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+      <script>
+    if (localStorage.getItem("loggedIn") !== "true") {
+        window.location.href = "login.html";
+    }
+</script>
+
+<header>
+    <button onclick="logout()">Logout</button>
+
+    <div class="logo">Flipkart</div>
+    <input type="text" id="searchInput" placeholder="Search for products" onkeyup="searchproduct()">
+    <button class="cart-btn">Cart 🛒</button>
+    <script>
+function logout() {
+    localStorage.removeItem("loggedIn");
+    window.location.href = "login.html";
+}
+</script>
+
+</header>
+
+<nav>
+    <ul>
+        <li><a href="https://www.flipkart.com/mobiles/apple~brand/pr?sid=tyy,4io" target="_blank">iPhone</a></li>
+        <li><a href="https://www.flipkart.com/samsung-mobile-store" target="_blank">Samsung</a></li>
+        <li><a href="https://www.flipkart.com/mobiles/vivo~brand/pr?sid=tyy,4io" target="_blank">Vivo</a></li>
+        <li><a href="https://www.flipkart.com/oppo-mobile-phones-store" target="_blank">Oppo</a></li>
+        <li><a href="https://www.flipkart.com/mobile-phones-store" target="_blank">More</a></li>
+    </ul>
+</nav>
+
+<main>
+    <div class="products">
+       <a href="product.html?id=1" class="product-link">
+        <div class="product-card">
+            <img src="iphone.jpg" width="220">
+            <h3 class="product-name">Apple iPhone 14</h3>
+            <p>₹99,999</p>
+            <button onclick="addToCart('Apple iPhone 14');event.preventDefault();">Add to Cart</button></a>
+        </div>
+       <a href="product.html?id=2" class="product-link">
+        <div class="product-card">
+            <img src="sumsung.jpg" width="220">
+            <h3 class="product-name">Samsung S23 Ultra</h3>
+            <p>₹45,999</p>
+            <button onclick="addToCart('Samsung S23 Ultra');event.preventDefault();">Add to Cart</button></a>
+        </div>
+       <a href="product.html?id=3" class="product-link">
+        <div class="product-card" >
+            <img src="vivo.jpg" width="220">
+            <h3 class="product-name">Vivo V60e</h3>
+            <p>₹1,11,999</p>
+            <button onclick="addToCart('Vivo V60e');event.preventDefault();">Add to Cart</button></a>
+        </div>
+
+    </div>
+</main>
+
+<footer>
+    <p>© 2026 Flipkart Clone. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
