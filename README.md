@@ -1,6 +1,3 @@
-🛒E-Commerce Website — HTML, CSS & JavaScript
-
-Here is a professional GitHub README.md you can directly copy into your repository.
 
 # 🛒 E-Commerce Website
 
